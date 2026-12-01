@@ -71,9 +71,9 @@
   },
   "devDependencies": {
     "@inflector/keeno-language-server": "workspace:*",
-    "@types/vscode": "~1.90.0",
-    "@volar/vscode": "~2.4.28",
-    "@vscode/vsce": "^4.0.0",
+    "@types/vscode": "~1.146.0",
+    "@volar/vscode": "~2.4.31",
+    "@vscode/vsce": "^4.1.1",
     "vscode-oniguruma": "^2.0.1",
     "vscode-textmate": "^9.3.2"
   }
